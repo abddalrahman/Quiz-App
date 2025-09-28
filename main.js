@@ -115,9 +115,9 @@ function showResults(count) {
     bullets.remove();
 
     if (rightAnswers > count / 2 && rightAnswers < count) {
-      theResults = `<span class="good">Good</span>, ${rightAnswers} From ${count}`;
+      theResults = `<span class="good">Good, ${rightAnswers} From ${count}</span> <a class="play-again" href="index.html">Test again</a>`;
     } else if (rightAnswers === count) {
-      theResults = `<span class="perfect">Perfect</span>, All Answers Is Good`;
+      theResults = `<span class="perfect">Perfect, All Answers Is Good </span><a class="play-again" href="index.html">Test again</a>`;
     } else {
       theResults = `<span class="bad">Bad, <span>${rightAnswers} From ${count}</span></span> <a class="play-again" href="index.html">Test again</a>` ;
     }
